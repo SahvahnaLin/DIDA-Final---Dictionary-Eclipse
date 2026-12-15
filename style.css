@@ -1,0 +1,19 @@
+.svg-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+.resetButton {
+    font-family: "Keania One", sans-serif;
+    color: #D5C8B5;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    background-color:#30343B;
+    font-size: 20px;
+    position: relative;
+    top: 130px;
+    right: 90px;
+}
